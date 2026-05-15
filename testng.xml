@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RediffSuite">
+
+    <test name="RediffAlertTests" preserve-order="true">
+        <classes>
+            <class name="tests.RediffAlertTest">
+                <methods>
+                    <include name="testSignInAlert"/>
+                    <include name="testForgotPasswordAlert"/>
+                    <include name="testPrivacyPolicyNewTab"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

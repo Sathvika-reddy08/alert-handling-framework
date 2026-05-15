@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Alert text fetched: Please enter a valid user name<br/>]]>
+    </line>
+    <line>
+      <![CDATA[Correct Sign In alert verified and alert closed<br/><br/>]]>
+    </line>
+    <line>
+      <![CDATA[TEST PASSED : testSignInAlert<br/><br/>]]>
+    </line>
+    <line>
+      <![CDATA[Alert text fetched: Please enter your email ID<br/>]]>
+    </line>
+    <line>
+      <![CDATA[Correct Forgot Password alert verified and alert closed<br/>]]>
+    </line>
+    <line>
+      <![CDATA[TEST PASSED : testForgotPasswordAlert<br/><br/>]]>
+    </line>
+    <line>
+      <![CDATA[Privacy Policy page opened in new tab and verified<br/>]]>
+    </line>
+    <line>
+      <![CDATA[TEST PASSED : testPrivacyPolicyNewTab<br/><br/>]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-04-20T16:15:07 IST" name="Surefire suite" finished-at="2026-04-20T16:16:27 IST" duration-ms="79677">
+    <groups>
+    </groups>
+    <test started-at="2026-04-20T16:15:07 IST" name="Surefire test" finished-at="2026-04-20T16:16:27 IST" duration-ms="79677">
+      <class name="tests.RediffAlertTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:15:07 IST" name="setup" finished-at="2026-04-20T16:16:22 IST" duration-ms="74480" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:22 IST" name="setUp" finished-at="2026-04-20T16:16:23 IST" duration-ms="1487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSignInAlert()[pri:1, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:23 IST" name="testSignInAlert" finished-at="2026-04-20T16:16:24 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Alert text fetched: Please enter a valid user name<br/>]]>
+            </line>
+            <line>
+              <![CDATA[Correct Sign In alert verified and alert closed<br/><br/>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testSignInAlert -->
+        <test-method is-config="true" signature="addReportLog(org.testng.ITestResult)[pri:0, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:24 IST" name="addReportLog" finished-at="2026-04-20T16:16:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSignInAlert status=SUCCESS method=RediffAlertTest.testSignInAlert()[pri:1, instance:tests.RediffAlertTest@7adda9cc] output=Alert text fetched: Please enter a valid user name<br/>]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[TEST PASSED : testSignInAlert<br/><br/>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addReportLog -->
+        <test-method signature="testForgotPasswordAlert()[pri:2, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:24 IST" name="testForgotPasswordAlert" finished-at="2026-04-20T16:16:26 IST" duration-ms="2070" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Alert text fetched: Please enter your email ID<br/>]]>
+            </line>
+            <line>
+              <![CDATA[Correct Forgot Password alert verified and alert closed<br/>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testForgotPasswordAlert -->
+        <test-method is-config="true" signature="addReportLog(org.testng.ITestResult)[pri:0, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:26 IST" name="addReportLog" finished-at="2026-04-20T16:16:26 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testForgotPasswordAlert status=SUCCESS method=RediffAlertTest.testForgotPasswordAlert()[pri:2, instance:tests.RediffAlertTest@7adda9cc] output=Alert text fetched: Please enter your email ID<br/>]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[TEST PASSED : testForgotPasswordAlert<br/><br/>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addReportLog -->
+        <test-method signature="testPrivacyPolicyNewTab()[pri:3, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:26 IST" name="testPrivacyPolicyNewTab" finished-at="2026-04-20T16:16:26 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Privacy Policy page opened in new tab and verified<br/>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testPrivacyPolicyNewTab -->
+        <test-method is-config="true" signature="addReportLog(org.testng.ITestResult)[pri:0, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:26 IST" name="addReportLog" finished-at="2026-04-20T16:16:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testPrivacyPolicyNewTab status=SUCCESS method=RediffAlertTest.testPrivacyPolicyNewTab()[pri:3, instance:tests.RediffAlertTest@7adda9cc] output=Privacy Policy page opened in new tab and verified<br/>]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[TEST PASSED : testPrivacyPolicyNewTab<br/><br/>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addReportLog -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RediffAlertTest@7adda9cc]" started-at="2026-04-20T16:16:26 IST" name="tearDown" finished-at="2026-04-20T16:16:27 IST" duration-ms="1061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RediffAlertTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
